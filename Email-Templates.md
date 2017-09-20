@@ -1,4 +1,4 @@
-Both the html and text file versions of the auto-generated email templates live [here] (https://github.com/BillionOysterProject/Digital-Platform/tree/master/modules/core/server/templates).
+Both the html and text file versions of the auto-generated email templates live [here](https://github.com/BillionOysterProject/Digital-Platform/tree/master/modules/core/server/templates).
 
 To make changes to the text of an auto-generated email, you need to edit both the html and the text version.  
 
